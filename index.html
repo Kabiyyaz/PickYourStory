@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎮 Pick Your Story 🎈</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌟 Cinta Bahasa Indonesia dengan Cerita Rakyat 🌟</h1>
+            <p>Ayo Pilih Cerita Kamu! 🎲</p>
+        </header>
+
+        <div class="game-area">
+            <div class="input-section">
+                <label for="nameInput">🎭 Masukkan Nama Kelompok:</label>
+                <input type="text" id="nameInput" placeholder="Ketik Nama Kelompok di sini...">
+                <button id="generateBtn">✨ Klik Di sini Ya! ✨</button>
+            </div>
+
+            <!-- Pop-up Modal -->
+            <div class="modal-overlay" id="modalOverlay">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2>🎊 Kalian Dapat Cerita: 🎊</h2>
+                    </div>
+                    <div class="modal-body">
+                        <div class="name-display" id="nameDisplay"></div>
+                        <div class="anomali-result" id="anomaliResult"></div>
+                        <canvas id="shareCanvas" width="600" height="400" style="display: none;"></canvas>
+                    </div>
+                    <div class="modal-buttons">
+                        <button id="shareImageBtn">�️ Bagikan Gambar</button>
+                        <button id="playAgainBtn">🔄 Main Lagi?!</button>
+                        <button id="closeModalBtn">❌ Tutup</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="decorations">
+            <div class="balloon balloon1">🎈</div>
+            <div class="balloon balloon2">🎈</div>
+            <div class="balloon balloon3">🎈</div>
+            <div class="star star1">⭐</div>
+            <div class="star star2">⭐</div>
+            <div class="star star3">⭐</div>
+            <div class="star star4">⭐</div>
+        </div>
+
+        <footer>
+            <p>🌈 Dibuat dengan ❤️ untuk anak-anak yang suka bermain, mari bermain bersama Ibu Bila🌈</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
